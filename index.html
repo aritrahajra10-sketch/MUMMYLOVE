@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1a0614">
+<title>মামের জন্য 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#ff4d8d;--peach:#ff9a76;--gold:#f5c97a;--soft:#ffd6e6}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+html,body{height:100%;overflow:hidden;color:#fff;font-family:'Hind Siliguri',system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+body{background:#14040f}
+.orb{position:fixed;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.45;animation:dr 18s ease-in-out infinite alternate}
+.o1{background:#c2185b;top:-25vmax;left:-20vmax}.o2{background:#6a1b9a;bottom:-28vmax;right:-22vmax;animation-delay:-9s}
+@keyframes dr{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+#bg{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#bg i{position:absolute;bottom:-40px;font-style:normal;opacity:.28;animation:up linear infinite;will-change:transform}
+@keyframes up{to{transform:translateY(-115vh) rotate(40deg)}}
+#pgw{position:fixed;top:0;left:0;right:0;height:3px;background:#fff1;z-index:9}
+#pg{height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .8s}
+#snd{position:fixed;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:9;background:#ffffff1f;backdrop-filter:blur(6px);border:1px solid #fff3;border-radius:50%;width:42px;height:42px;font-size:19px;color:#fff;display:none}
+.scene{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:calc(22px + env(safe-area-inset-top)) 18px calc(22px + env(safe-area-inset-bottom));text-align:center;opacity:0;transform:translateY(30px) scale(.97);filter:blur(8px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1),filter .8s}
+.scene.on{opacity:1;transform:none;filter:none}
+.card{position:relative;background:linear-gradient(160deg,#ffffff1c,#ffffff0a);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff2e;border-radius:26px;padding:26px 22px;max-width:580px;width:100%;max-height:80vh;overflow:auto;box-shadow:0 20px 60px #0006}
+.card::before{content:'';position:absolute;top:0;left:12%;right:12%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+h1,h2,h3{font-family:'Tiro Bangla',serif;font-weight:400;color:var(--soft);margin-bottom:10px;line-height:1.35}
+h1{font-size:clamp(3rem,16vw,5rem);background:linear-gradient(135deg,#fff,var(--soft) 40%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:1.55rem}h3{font-size:1.25rem}
+p{line-height:1.95;margin-bottom:14px;font-size:1.05rem;color:#fff;opacity:.92}
+.tag{display:inline-block;font-size:.8rem;letter-spacing:.04em;color:var(--gold);border:1px solid #f5c97a55;border-radius:20px;padding:3px 14px;margin-bottom:10px}
+.b{background:linear-gradient(135deg,var(--rose),var(--peach));color:#fff;border:0;border-radius:40px;padding:14px 30px;font:600 1.05rem 'Hind Siliguri',sans-serif;margin-top:14px;cursor:pointer;box-shadow:0 8px 24px #ff4d8d66;transition:transform .2s,box-shadow .2s}
+.b:active{transform:scale(.94)}
+.b.pop{animation:pop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.h{display:none!important}
+.o{display:block;width:100%;background:#ffffff1f;box-shadow:none;border:1px solid #ffffff26}
+.sk{animation:sk .4s}
+@keyframes sk{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.pr p{opacity:0;animation:fi 1.3s forwards}
+@keyframes fi{from{opacity:0;transform:translateY(16px)}to{opacity:.92;transform:none}}
+.beat{animation:beat 1.3s infinite}
+@keyframes beat{14%{transform:scale(1.18)}28%{transform:scale(1)}42%{transform:scale(1.12)}70%{transform:scale(1)}}
+.seal{width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7aa8,#b0124d);display:flex;align-items:center;justify-content:center;font-size:3.4rem;box-shadow:0 0 0 0 #ff4d8d88;animation:rip 2.2s infinite;margin-bottom:18px}
+@keyframes rip{to{box-shadow:0 0 0 38px #ff4d8d00}}
+.area{position:relative;width:100%;max-width:560px;height:56vh;overflow:hidden;border-radius:22px;background:linear-gradient(#ffffff10,#ffffff05);border:1px solid #ffffff1f}
+.fh{position:absolute;top:-50px;font-size:40px;animation:fall linear forwards;cursor:pointer}
+@keyframes fall{to{transform:translateY(70vh)}}
+.sc{font-weight:600;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:400px;width:100%;perspective:800px}
+.mc{position:relative;aspect-ratio:1;cursor:pointer;transform-style:preserve-3d;transition:transform .5s}
+.mc.f{transform:rotateY(180deg)}
+.mc::before,.mc b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;font-weight:400}
+.mc::before{content:'?';background:linear-gradient(135deg,var(--rose),var(--peach));font-size:1.5rem;color:#fff}
+.mc b{transform:rotateY(180deg);background:#ffffff26;font-size:2rem;border:1px solid #fff3}
+.mc.m b{background:#ff4d8d55}
+#tg{position:absolute;top:30px;left:0;font-size:44px;will-change:transform}
+#bw{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);font-size:44px}
+#ar{position:absolute;bottom:56px;left:50%;width:4px;height:50px;margin-left:-2px;background:linear-gradient(#ffd54f,#ff8a65);border-radius:2px;will-change:transform}
+#ar::before{content:'';position:absolute;top:-11px;left:-6px;border:8px solid transparent;border-bottom:12px solid #ffd54f;border-top:0}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;max-width:360px;margin:6px 0 12px}
+.rg button{aspect-ratio:1;border:1px solid #fff3;border-radius:20px;background:#ffffff14;font-size:2rem;color:#fff;transition:transform .3s,background .3s}
+.rg button.d{background:#ff4d8d44;transform:scale(.94)}
+#rs{min-height:92px;max-width:440px;font-family:'Tiro Bangla',serif;font-size:1.2rem;line-height:1.8;color:var(--soft)}
+#no{transition:left .25s,top .25s;background:#4a3a45;box-shadow:none}
+.fly{display:inline-block;animation:fl 2.4s ease-out both}
+@keyframes fl{from{transform:translateX(-140px);opacity:0}to{transform:none;opacity:1}}
+.sig{font-family:'Tiro Bangla',serif;font-size:1.3rem;color:var(--gold);text-align:right}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+.tt{aspect-ratio:1;border-radius:16px;background:#ffffff1a;border:1px solid #fff3;display:flex;align-items:center;justify-content:center;font-size:2.4rem;cursor:pointer;user-select:none}
+.bl{position:absolute;width:62px;height:76px;border-radius:50% 50% 48% 48%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:1.2rem;cursor:pointer;color:#fff;animation:bob 3s ease-in-out infinite alternate;box-shadow:inset -8px -8px 14px #0003}
+.bl::after{content:'';position:absolute;bottom:-12px;width:2px;height:14px;background:#fff6}
+@keyframes bob{to{transform:translateY(-14px)}}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div>
+<div id="bg"></div>
+<div id="pgw"><div id="pg"></div></div>
+<button id="snd" onclick="tog()" aria-label="গান">🔊</button>
+<audio id="au" src="song.mp3" loop preload="auto"></audio>
+
+<!-- ০ শুরু -->
+<section class="scene">
+  <div class="seal">💌</div>
+  <span class="tag">শুধু তোমার জন্য</span>
+  <h2>একটা ছোট্ট সারপ্রাইজ অপেক্ষা করছে</h2>
+  <p>ফোনের আওয়াজ একটু বাড়িয়ে নাও 🎶</p>
+  <button class="b" onclick="start()">খুলে দেখো 💖</button>
+</section>
+
+<!-- ১ ইনট্রো -->
+<section class="scene">
+  <div style="font-size:3.4rem"><span class="fly">➳</span><span class="beat">💘</span></div>
+  <h1 style="margin-top:12px">মাম</h1>
+  <p>এই পৃথিবীর সবচেয়ে প্রিয় মানুষটার জন্য,<br>তার মামের ছানার পক্ষ থেকে 🥰</p>
+  <button class="b" onclick="nx()">শুরু করি →</button>
+</section>
+
+<!-- ২ চিঠি -->
+<section class="scene">
+  <div class="card pr" id="l2">
+    <h2>শুধু তোমার জন্য 🌹</h2>
+    <p>মাম, জানো, তোমার নামটা উচ্চারণ করলেই আমার ঠোঁটে হাসি এসে যায়। তুমি আমার জীবনের সবচেয়ে সুন্দর গল্প, যার প্রতিটা পাতায় শুধু তুমি।</p>
+    <p>আমি বিষ্ণুপুরে, তুমি কলকাতায়। মাঝে অনেকটা পথ, তবু প্রতি সকালে চোখ খুললেই আগে তোমার মুখটা মনে পড়ে, আর রাতে তোমার কথা ভাবতে ভাবতেই ঘুমিয়ে পড়ি। তুমি আমার প্রতিটা দিনের শুরু আর প্রতিটা রাতের শেষ।</p>
+    <p>তুমি যখন হাসো, আমার পুরো পৃথিবীটা আলো হয়ে যায়। তোমার গলার আওয়াজ আমার কাছে পৃথিবীর সবচেয়ে মিষ্টি সুর। তুমি পাশে থাকলে আমি সব পারি, আর তুমি ভাবনায় থাকলেই আমার মন ভরে যায়।</p>
+    <p>এই ওয়েবসাইটের প্রতিটা কোণায় আমি আমার মনটা রেখে দিয়েছি। এসো, খেলতে খেলতে দেখো, তোমার মামের ছানা তোমাকে কতটা, কতটা ভালোবাসে 💞</p>
+    <div style="text-align:center"><button class="b h" id="n2" onclick="nx()">খেলা শুরু 🎮</button></div>
+  </div>
+</section>
+
+<!-- ৩ খেলা ১ -->
+<section class="scene">
+  <span class="tag">খেলা ১ / ১১</span>
+  <h2>হৃদয় ধরো 💖</h2>
+  <p>১২টা হৃদয় ধরো, কিন্তু 💔 থেকে সাবধান! <span class="sc" id="c3"></span></p>
+  <div class="area" id="a3"></div>
+  <button class="b h" id="n3" onclick="nx()">দারুণ! পরের ধাপ →</button>
+</section>
+
+<!-- ৪ খেলা ২ -->
+<section class="scene">
+  <span class="tag">খেলা ২ / ১১</span>
+  <h2>স্মৃতির জোড়া 🌙</h2>
+  <p>একই জোড়াগুলো মেলাও। <span class="sc" id="c4"></span></p>
+  <div class="grid" id="a4"></div>
+  <button class="b h" id="n4" onclick="nx()">সব মিলেছে! →</button>
+</section>
+
+<!-- ৫ কারণ -->
+<section class="scene">
+  <span class="tag">একটু থামো</span>
+  <h2>তোমাকে ভালোবাসার ৬টা কারণ</h2>
+  <p>প্রতিটা হৃদয় ছুঁয়ে দেখো 💗</p>
+  <div class="rg" id="rg"></div>
+  <div id="rs"></div>
+  <button class="b h" id="n5" onclick="nx()">পরের খেলা →</button>
+</section>
+
+<!-- ৬ খেলা ৩ -->
+<section class="scene">
+  <span class="tag">খেলা ৩ / ১১</span>
+  <h2>কিউপিডের তীর 🏹</h2>
+  <p>চলন্ত হৃদয়ে ৩ বার তীর লাগাও! <span class="sc" id="c6"></span></p>
+  <div class="area" id="a6"><div id="tg">💗</div><div id="ar"></div><div id="bw">🏹</div></div>
+  <button class="b" id="sh">তীর ছোড়ো!</button>
+  <button class="b h" id="n6" onclick="nx()">অব্যর্থ লক্ষ্য! →</button>
+</section>
+
+<!-- ৭ খেলা ৪ -->
+<section class="scene">
+  <div class="card">
+    <span class="tag">খেলা ৪ / ১১</span>
+    <h2>আমাদের কুইজ 🥰</h2>
+    <div id="a7"></div>
+    <button class="b h" id="n7" onclick="nx()">পরের ধাপ →</button>
+  </div>
+</section>
+
+<!-- ৮ খেলা ৫ : ঘষে দেখো -->
+<section class="scene">
+  <span class="tag">খেলা ৫ / ১১</span>
+  <h2>লুকোনো চিঠি ✨</h2>
+  <p>আঙুল দিয়ে ঘষে দেখো, ভেতরে কী লুকিয়ে আছে</p>
+  <div class="area" id="a8" style="height:40vh;max-width:420px">
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:22px;font-family:'Tiro Bangla',serif;font-size:1.3rem;line-height:1.8;color:var(--soft)">মামের ছানার সারাজীবনের একটাই স্বপ্ন: প্রতিটা সকালে তোমার পাশে চোখ মেলা। ভালোবাসি, আমার সবটুকু দিয়ে 💘</div>
+    <canvas id="cv" style="position:absolute;inset:0;width:100%;height:100%;touch-action:none"></canvas>
+  </div>
+  <button class="b h" id="n8" onclick="nx()">পরের খেলা →</button>
+</section>
+
+<!-- ৯ খেলা ৬ : তারার হৃদয় -->
+<section class="scene">
+  <span class="tag">খেলা ৬ / ১১</span>
+  <h2>আকাশে আমাদের হৃদয় 🌌</h2>
+  <p>তারাগুলো ১ থেকে ৮ ক্রমে ছোঁও <span class="sc" id="c9"></span></p>
+  <div class="area" id="a9" style="max-width:380px"><svg id="sv" viewBox="0 0 100 100" style="width:100%;height:100%"></svg></div>
+  <button class="b h" id="n9" onclick="nx()">পরের খেলা →</button>
+</section>
+
+<!-- ১০ খেলা ৭ : টিক-ট্যাক-টো -->
+<section class="scene">
+  <span class="tag">খেলা ৭ / ১১</span>
+  <h2>প্রেমের টিক-ট্যাক-টো ❤️</h2>
+  <p>তুমি ❤️, আমি 🌹। টানা ৩টে মেলাও, জিতে যাও! <span class="sc" id="c10"></span></p>
+  <div class="grid" id="a10" style="grid-template-columns:repeat(3,1fr);max-width:300px"></div>
+  <button class="b h" id="n10" onclick="nx()">পরের খেলা →</button>
+</section>
+
+<!-- ১১ খেলা ৮ : ভালোবাসার মিটার -->
+<section class="scene">
+  <span class="tag">খেলা ৮ / ১১</span>
+  <h2>ভালোবাসার মিটার 💘</h2>
+  <p>বোতামটা চেপে ধরে রাখো, দেখি আমার ভালোবাসা কতদূর যায়!</p>
+  <div style="width:100%;max-width:380px;height:26px;border-radius:20px;background:#ffffff1f;overflow:hidden;border:1px solid #fff3;margin:8px 0"><div id="mt" style="height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--gold))"></div></div>
+  <div class="sc" id="mp" style="font-size:2rem">0%</div>
+  <button class="b" id="hold" style="padding:22px 38px;font-size:1.2rem">চেপে ধরো 💖</button>
+  <button class="b h" id="n11" onclick="nx()">শেষ ধাপের দিকে →</button>
+</section>
+
+<!-- ১২ খেলা ৯ : বেলুন -->
+<section class="scene">
+  <span class="tag">খেলা ৯ / ১১</span>
+  <h2>বেলুন ফাটাও 🎈</h2>
+  <p>বেলুনগুলো ঠিক ক্রমে ফাটাও, একটা মিষ্টি কথা তৈরি হবে! <span class="sc" id="c12"></span></p>
+  <div class="area" id="a12" style="max-width:380px"></div>
+  <div id="wd" style="font-family:'Tiro Bangla',serif;font-size:1.7rem;color:var(--gold);min-height:2.4rem;margin-top:8px"></div>
+  <button class="b h" id="n12" onclick="nx()">পরের খেলা →</button>
+</section>
+
+<!-- ১৩ খেলা ১০ : আলাদাটা খোঁজো -->
+<section class="scene">
+  <span class="tag">খেলা ১০ / ১১</span>
+  <h2>আলাদা ইমোজিটা খোঁজো 🔍</h2>
+  <p>প্রতি রাউন্ডে একটা আলাদা ইমোজি লুকিয়ে আছে! <span class="sc" id="c13"></span></p>
+  <div class="grid" id="a13" style="grid-template-columns:repeat(5,1fr);max-width:360px"></div>
+  <button class="b h" id="n13" onclick="nx()">শেষ ধাপের দিকে →</button>
+</section>
+
+<!-- ১৪ দূরত্ব -->
+<section class="scene">
+  <h2>বিষ্ণুপুর ❤️ কলকাতা</h2>
+  <svg viewBox="0 0 300 200" style="width:100%;max-width:420px">
+    <path id="pt" d="M40,45 Q170,0 260,150" fill="none" stroke="#ff8fb7" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle cx="40" cy="45" r="7" fill="#ffd6e6"/><circle cx="260" cy="150" r="7" fill="#ffd6e6"/>
+    <text x="40" y="70" fill="#fff" font-size="13" text-anchor="middle">বিষ্ণুপুর</text>
+    <text x="260" y="175" fill="#fff" font-size="13" text-anchor="middle">কলকাতা</text>
+    <text font-size="22" text-anchor="middle" dy="6">💖<animateMotion dur="4s" repeatCount="indefinite"><mpath href="#pt"/></animateMotion></text>
+  </svg>
+  <p style="max-width:460px">মাঝখানে যত কিলোমিটারই থাকুক, আমার হৃদয়ের প্রতিটা স্পন্দন তোমার দিকেই ছুটে যায়। আমার সব ভালোবাসা প্রতি মুহূর্তে পথ চিনে ঠিক তোমার কাছে পৌঁছে যায়।</p>
+  <button class="b" onclick="nx()">শেষ খেলা →</button>
+</section>
+
+<!-- ১৩ খেলা ৯ -->
+<section class="scene">
+  <span class="tag">খেলা ১১ / ১১</span>
+  <h2>একটাই প্রশ্ন 🥰</h2>
+  <p style="font-size:1.3rem">মাম, তুমি কি জন্ম জন্ম ধরে আমার হয়ে থাকবে?</p>
+  <div style="display:flex;gap:14px;align-items:center;justify-content:center">
+    <button class="b" id="yes" onclick="yes()">হ্যাঁ, সবসময় 💖</button>
+    <button class="b" id="no">না 😜</button>
+  </div>
+</section>
+
+<!-- ১৪ শেষ -->
+<section class="scene">
+  <div class="card pr" id="l10">
+    <h2>আমার মাম, আমার সবকিছু 💞</h2>
+    <p style="text-align:center;font-family:'Tiro Bangla',serif;font-size:1.3rem;color:var(--gold)">মাম + মামের ছানা = ♾️</p>
+    <p>তোমার এই "হ্যাঁ" শুনে আমার বুকের ভেতরটা আনন্দে নাচছে। জানো, তুমি পাশে থাকলে ছোট্ট একটা চায়ের কাপও স্বর্গ মনে হয়, আর তুমি ভাবনায় এলেই সবচেয়ে সাধারণ দিনটাও উৎসব হয়ে যায়।</p>
+    <p>আমি প্রতিজ্ঞা করছি, প্রতিটা দিন তোমাকে আরও বেশি ভালোবাসবো, আরও বেশি আদর করবো, আর তোমার হাসিটাই হবে আমার সবচেয়ে বড় সাফল্য। তুমি আমার প্রথম ভাবনা, আমার সব ভরসা, আমার সব স্বপ্নের ঠিকানা।</p>
+    <p>খুব শিগগির দেখা হবে, আর সেদিন তোমাকে এত শক্ত করে জড়িয়ে ধরবো, যেন সব দূরত্ব এক নিমেষে মুছে যায়। ততদিন আমার সব ভালোবাসা তোমার সঙ্গেই রইলো। ভালোবাসি, মাম। এই জীবনে, আর পরের জীবনেও। ♾️</p>
+    <p class="sig">— শুধু তোমারই, মামের ছানা 💞</p>
+    <div style="text-align:center"><button class="b" onclick="go(1)">আবার দেখো 🔁</button></div>
+  </div>
+</section>
+
+<script>
+const $=s=>document.querySelector(s),sc=[...document.querySelectorAll('.scene')],au=$('#au');
+let cur=-1,T=[],R=0;
+(()=>{const b=$('#bg'),e=['💖','💗','🌸','✨','💕'];for(let i=0;i<14;i++){const x=document.createElement('i');x.textContent=e[i%5];x.style.left=Math.random()*100+'%';x.style.fontSize=14+Math.random()*20+'px';x.style.animationDuration=9+Math.random()*10+'s';x.style.animationDelay=-Math.random()*15+'s';b.appendChild(x)}})();
+const I={};
+function go(i){T.forEach(clearInterval);T=[];cancelAnimationFrame(R);const p=sc[cur];
+ if(p){p.classList.remove('on');setTimeout(()=>{if(p!==sc[cur])p.style.display='none'},800)}
+ cur=i;const s=sc[i];s.style.display='flex';void s.offsetWidth;requestAnimationFrame(()=>s.classList.add('on'));
+ $('#pg').style.width=i/(sc.length-1)*100+'%';I[i]&&I[i]()}
+const nx=()=>go(cur+1),hide=id=>$('#'+id).classList.add('h');
+const win=id=>{const n=$('#'+id);n.classList.remove('h');n.classList.remove('pop');void n.offsetWidth;n.classList.add('pop');boom(18)};
+function start(){au.play().catch(()=>addEventListener('pointerdown',()=>au.play().catch(()=>{}),{once:true}));$('#snd').style.display='block';nx()}
+function tog(){au.paused?(au.play(),$('#snd').textContent='🔊'):(au.pause(),$('#snd').textContent='🔇')}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)au.pause();else if($('#snd').textContent=='🔊'&&cur>0)au.play().catch(()=>{})});
+function boom(n){for(let i=0;i<n;i++){const e=document.createElement('span');e.textContent=['💖','💗','🌸','✨'][i%4];e.style.cssText='position:fixed;left:50%;top:50%;font-size:26px;z-index:20;pointer-events:none';document.body.appendChild(e);e.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${(Math.random()-.5)*Math.min(innerWidth,700)}px,${(Math.random()-.5)*innerHeight}px) rotate(${Math.random()*360}deg)`,opacity:0}],{duration:1600,easing:'ease-out'}).onfinish=()=>e.remove()}}
+I[2]=()=>{const p=document.querySelectorAll('#l2 p');p.forEach((x,k)=>x.style.animationDelay=k*1.8+'s');T.push(setTimeout(()=>$('#n2').classList.remove('h'),p.length*1800+800))};
+// খেলা ১
+I[3]=()=>{let n=0;const G=12,a=$('#a3'),c=$('#c3');a.innerHTML='';c.textContent='0/'+G;hide('n3');
+ T.push(setInterval(()=>{const bad=Math.random()<.18,h=document.createElement('span');h.className='fh';h.textContent=bad?'💔':['💖','💗','💘','💕'][Math.random()*4|0];h.style.left=Math.random()*84+'%';h.style.animationDuration=2.4+Math.random()*1.4+'s';
+  h.onpointerdown=()=>{if(h.d)return;h.d=1;if(bad){n=Math.max(0,n-2);h.textContent='😢'}else{n++;h.textContent='✨'}c.textContent=n+'/'+G;setTimeout(()=>h.remove(),250);if(n>=G){T.forEach(clearInterval);a.innerHTML='';win('n3')}};
+  h.onanimationend=()=>h.remove();a.appendChild(h)},620))};
+// খেলা ২
+I[4]=()=>{const e=['💖','🌹','🌙','🎶','🍫','🌸'],d=[...e,...e].sort(()=>Math.random()-.5),b=$('#a4');b.innerHTML='';let o=[],m=0,k=0;$('#c4').textContent='চাল: 0';hide('n4');
+ d.forEach(x=>{const c=document.createElement('div');c.className='mc';c.innerHTML='<b>'+x+'</b>';
+  c.onclick=()=>{if(c.classList.contains('f')||o.length>1)return;c.classList.add('f');o.push(c);
+   if(o.length==2){$('#c4').textContent='চাল: '+ ++m;if(o[0].textContent==o[1].textContent){o.forEach(y=>y.classList.add('m'));o=[];if(++k==6)setTimeout(()=>win('n4'),500)}else setTimeout(()=>{o.forEach(y=>y.classList.remove('f'));o=[]},800)}};b.appendChild(c)})};
+// কারণ
+const RS=['তোমার হাসি, যেটা দেখলে আমার সারাদিনের ক্লান্তি এক নিমেষে উড়ে যায়।','তোমার চোখ, যেখানে আমি আমার পুরো ভবিষ্যৎটা দেখতে পাই।','তুমি আমার না-বলা কথাও বুঝে ফেলো, যেন আমাদের দুটো মন একই সুতোয় বাঁধা।','তোমার যত্ন আর আদর, যা আমাকে প্রতিদিন নতুন করে প্রেমে ফেলে।','তুমি আছো বলেই আমি আরও ভালো মানুষ হতে চাই।','শুধু এই কারণে, যে তুমি তুমি। আর আমি তোমারই। 💞'];
+I[5]=()=>{const g=$('#rg'),r=$('#rs');g.innerHTML='';r.textContent='';hide('n5');let k=0;
+ RS.forEach(t=>{const b=document.createElement('button');b.textContent='💗';b.onclick=()=>{r.style.opacity=0;setTimeout(()=>{r.textContent=t;r.style.opacity=1},150);r.style.transition='opacity .4s';if(!b.classList.contains('d')){b.classList.add('d');b.textContent='💖';if(++k==6)setTimeout(()=>win('n5'),1200)}};g.appendChild(b)})};
+// খেলা ৩
+I[6]=()=>{let h=0,x=0,dir=1,fire=0;const tg=$('#tg'),ar=$('#ar'),st=$('#a6'),c=$('#c6'),sh=$('#sh');c.textContent='0/3';hide('n6');sh.classList.remove('h');
+ const loop=()=>{x+=dir*(2.6+h*.9);const w=st.clientWidth-50;if(x>w){x=w;dir=-1}if(x<0){x=0;dir=1}tg.style.transform='translateX('+x+'px)';R=requestAnimationFrame(loop)};loop();
+ sh.onclick=()=>{if(fire)return;fire=1;ar.style.transition='transform .4s ease-in';ar.style.transform='translateY(-'+(st.clientHeight-100)+'px)';
+  T.push(setTimeout(()=>{const a=ar.getBoundingClientRect(),t=tg.getBoundingClientRect();
+   if(Math.abs(a.left+a.width/2-(t.left+t.width/2))<36){c.textContent=++h+'/3';tg.textContent='💥';setTimeout(()=>tg.textContent='💗',300);boom(6)}
+   ar.style.transition='none';ar.style.transform='none';fire=0;
+   if(h>=3){cancelAnimationFrame(R);sh.classList.add('h');win('n6')}},430))}};
+// খেলা ৪
+const Q=[['মাম আমার কাছে কী?',['শুধু একজন মানুষ','আমার পুরো পৃথিবী','অচেনা কেউ'],1],['মামের ছানা মামকে কতটা ভালোবাসে?',['একটু একটু','মাঝারি','আকাশ-পাতাল, সীমাহীন ♾️'],2],['দূরে থেকেও আমাদের কী কাছে রাখে?',['কিছুই না','ভালোবাসা আর বিশ্বাস','শুধু নেটওয়ার্ক 😜'],1]];
+I[7]=()=>{let i=0;const b=$('#a7');hide('n7');(function s(){const q=Q[i];b.innerHTML='<h3>'+q[0]+'</h3>';
+ q[1].forEach((t,j)=>{const x=document.createElement('button');x.className='b o';x.textContent=t;
+  x.onclick=()=>{if(j==q[2]){++i<Q.length?s():(b.innerHTML='<h3>সব ঠিক! 🥰 তুমি আমাকে সত্যিই চেনো।</h3>',win('n7'))}else{x.classList.remove('sk');void x.offsetWidth;x.classList.add('sk');x.textContent='উঁহু, আবার ভাবো 😤'}};b.appendChild(x)})})()};
+// খেলা ৫: ঘষা কার্ড
+I[8]=()=>{const c=$('#cv'),a=$('#a8'),w=a.clientWidth,h=a.clientHeight,x=c.getContext('2d');c.width=w;c.height=h;hide('n8');c.style.display='block';c.style.opacity=1;
+ const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'#ff4d8d');g.addColorStop(1,'#f5c97a');x.globalCompositeOperation='source-over';x.fillStyle=g;x.fillRect(0,0,w,h);x.fillStyle='#fff';x.font="600 22px 'Hind Siliguri'";x.textAlign='center';x.fillText('ঘষো ✨',w/2,h/2);
+ x.globalCompositeOperation='destination-out';let d=0,ok=0;
+ const er=e=>{if(!d)return;const r=c.getBoundingClientRect();x.beginPath();x.arc(e.clientX-r.left,e.clientY-r.top,26,0,7);x.fill()};
+ c.onpointerdown=e=>{d=1;c.setPointerCapture(e.pointerId);er(e)};c.onpointermove=er;
+ c.onpointerup=()=>{d=0;if(ok)return;const q=x.getImageData(0,0,w,h).data;let t=0;for(let i=3;i<q.length;i+=64)if(q[i]<10)t++;
+  if(t/(q.length/64)>.55){ok=1;c.style.transition='opacity .6s';c.style.opacity=0;setTimeout(()=>{c.style.display='none';win('n8')},600)}}};
+// খেলা ৬: তারার হৃদয়
+I[9]=()=>{const sv=$('#sv'),n=8,P=[];let k=0;sv.innerHTML='';hide('n9');$('#c9').textContent='0/8';
+ for(let i=0;i<n;i++){const t=Math.PI+i*2*Math.PI/n;P.push([50+16*Math.sin(t)**3*2.6,50-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*2.6])}
+ for(let i=0;i<30;i++)sv.insertAdjacentHTML('beforeend',`<circle cx="${Math.random()*100}" cy="${Math.random()*100}" r=".5" fill="#fff" opacity=".5"/>`);
+ P.forEach((p,i)=>sv.insertAdjacentHTML('beforeend',`<g data-i="${i}" style="cursor:pointer"><circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#f5c97a" opacity=".25"><animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite"/></circle><circle cx="${p[0]}" cy="${p[1]}" r="3.6" fill="#f5c97a"/><text x="${p[0]}" y="${p[1]+1.6}" font-size="4.6" text-anchor="middle" fill="#14040f" font-weight="700">${i+1}</text></g>`));
+ const ln=(a,b)=>sv.insertAdjacentHTML('afterbegin',`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="#ff8fb7" stroke-width="1"/>`);
+ sv.onpointerdown=e=>{const g=e.target.closest('g');if(!g||+g.dataset.i!==k)return;if(k)ln(P[k-1],P[k]);g.style.opacity=.6;$('#c9').textContent=++k+'/8';
+  if(k==n){ln(P[n-1],P[0]);sv.insertAdjacentHTML('beforeend','<text x="50" y="52" font-size="7" text-anchor="middle" fill="#ffd6e6">মাম ♥</text>');win('n9')}}};
+// খেলা ৭: টিক-ট্যাক-টো
+I[10]=()=>{const g=$('#a10'),L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];let B,over;hide('n10');
+ const W=p=>L.some(l=>l.every(i=>B[i]==p)),draw=()=>[...g.children].forEach((c,i)=>c.textContent=B[i]||''),
+ reset=()=>{B=Array(9).fill('');over=0;$('#c10').textContent='';draw()},
+ end=m=>{over=1;$('#c10').textContent=m;setTimeout(reset,1300)};
+ g.innerHTML='';
+ for(let i=0;i<9;i++){const c=document.createElement('div');c.className='tt';
+  c.onclick=()=>{if(over||B[i])return;B[i]='❤️';draw();
+   if(W('❤️')){over=1;win('n10');return}
+   if(B.every(Boolean))return end('ড্র! আবার 😄');
+   setTimeout(()=>{if(over)return;const e=B.map((v,j)=>v?-1:j).filter(j=>j>=0);let m=e[Math.random()*e.length|0];
+    for(const l of L){if(l.filter(j=>B[j]=='🌹').length==2){const f=l.find(j=>!B[j]);if(f!=null&&Math.random()<.35)m=f}}
+    B[m]='🌹';draw();if(W('🌹'))end('এবার আমি জিতলাম 😜 আবার!');else if(B.every(Boolean))end('ড্র! আবার 😄')},450)};
+  g.appendChild(c)}
+ reset()};
+// খেলা ৯: বেলুন
+I[12]=()=>{const S=['ভা','লো','বা','সি','মা','ম'],a=$('#a12'),w=$('#wd');let k=0;a.innerHTML='';w.textContent='';hide('n12');$('#c12').textContent='0/6';
+ S.map((t,i)=>[t,i]).sort(()=>Math.random()-.5).forEach(([t,i],j)=>{const b=document.createElement('div');b.className='bl';b.textContent=t;b.style.background=`hsl(${330+j*14} 85% 60%)`;b.style.left=(j%3)*31+7+'%';b.style.top=(j<3?12:52)+Math.random()*12+'%';b.style.animationDelay=-Math.random()*3+'s';
+  b.onpointerdown=()=>{if(i!==k){b.animate([{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'none'}],{duration:300});return}
+   k++;b.textContent='💥';setTimeout(()=>b.remove(),200);w.textContent=S.slice(0,k).join('');$('#c12').textContent=k+'/6';if(k==6){w.textContent='ভালোবাসি মাম 💖';win('n12')}};a.appendChild(b)})};
+// খেলা ১০: আলাদাটা খোঁজো
+I[13]=()=>{const P=[['💖','💗'],['🌹','🌷'],['😍','🥰'],['🌙','🌛'],['💘','💝'],['🍓','🍒']],g=$('#a13');let r=0;hide('n13');g.style.pointerEvents='';
+ (function s(){g.innerHTML='';$('#c13').textContent=r+'/6';const [a,b]=P[r],o=Math.random()*20|0;
+  for(let i=0;i<20;i++){const c=document.createElement('div');c.className='tt';c.style.fontSize='1.7rem';c.textContent=i==o?b:a;
+   c.onclick=()=>{if(i==o){if(++r==6){$('#c13').textContent='6/6';g.style.pointerEvents='none';win('n13')}else s()}else c.animate([{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:250})};g.appendChild(c)}})()};
+// খেলা ৮: ভালোবাসার মিটার
+I[11]=()=>{let v=0,on=0;const m=$('#mt'),p=$('#mp'),b=$('#hold');m.style.width=0;p.textContent='0%';hide('n11');b.style.display='';
+ T.push(setInterval(()=>{v=Math.max(0,Math.min(150,v+(on?1.6:-1.2)));m.style.width=Math.min(v,100)+'%';p.textContent=v>=150?'♾️ সীমাহীন!':v>100?Math.round(v*10)+'%':Math.round(v)+'%';
+  if(v>=150){on=0;b.style.display='none';T.forEach(clearInterval);win('n11')}},30));
+ b.onpointerdown=()=>on=1;b.onpointerup=b.onpointerleave=b.onpointercancel=()=>on=0};
+// খেলা ৯
+I[15]=()=>{let z=1;const n=$('#no'),y=$('#yes');n.style.position='';n.style.left=n.style.top='';y.style.transform='';
+ const run=e=>{e&&e.preventDefault();n.style.position='fixed';n.style.left=Math.random()*(innerWidth-110)+'px';n.style.top=Math.max(60,Math.random()*(innerHeight-60))+'px';z+=.18;y.style.transform='scale('+Math.min(z,2.2)+')'};
+ n.onpointerenter=run;n.ontouchstart=run;n.onclick=run};
+const yes=()=>{boom(40);go(16)};
+I[16]=()=>{const p=document.querySelectorAll('#l10 p');p.forEach((x,k)=>x.style.animationDelay=k*1.6+'s');boom(30)};
+document.addEventListener('pointerdown',e=>{const x=document.createElement('span');x.textContent='💗';x.style.cssText=`position:fixed;left:${e.clientX-10}px;top:${e.clientY-10}px;font-size:20px;pointer-events:none;z-index:20`;document.body.appendChild(x);x.animate([{transform:'translateY(0) scale(1)',opacity:1},{transform:'translateY(-60px) scale(1.6)',opacity:0}],{duration:900}).onfinish=()=>x.remove()});
+go(0);
+</script>
+</body>
+</html>
